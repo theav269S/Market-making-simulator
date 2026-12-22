@@ -44,4 +44,4 @@ for skew in [0.0,0.05]:
     print(f"Skew: {skew}")
     print(f"Mean revenue:{np.mean(revs):.2f}")
     print(f"Std revenue: {std_dev(revs):.2f}")
-    print(f"Avg positions: {np.mean(positions):.0f}")
+    print(f"Avg largest position: {np.mean(positions):.0f}")
